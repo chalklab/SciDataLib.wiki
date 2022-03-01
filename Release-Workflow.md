@@ -61,11 +61,11 @@ version = "v0.2.6"
 ```
   - if this was not done, commit this change before tagging
 - create the tag
-  - "test-vMAJOR.MINOR.PATCH"
+  - "vMAJOR.MINOR.PATCH"
   - e.g. `git tag v0.2.6`
 
 #### Automatically deploy release via tag to [PyPi](https://pypi.org/project/scidatalib)
-- after creating the test tag previously, push latest tags
+- after creating the tag previously, push latest tags
   - `git push --tags`
 - check GitHub Actions release
   - pushing the tag will initiate the GitHub Actions `.github/workflows/releases.yml` workflow, called "Release to PyPi"
@@ -73,7 +73,7 @@ version = "v0.2.6"
   - look for the new package on the SciDataLib PyPi list: https://pypi.org/project/scidatalib/#history
 
 #### Manually deploy release to [PyPi](https://pypi.org/project/scidatalib)
-- after creating the test tag previously, prepare the release using poetry:
+- after creating the tag previously, prepare the release using poetry:
 ```
 poetry build
 ```
