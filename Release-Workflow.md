@@ -1,10 +1,8 @@
-## Release Workflow
-
-### Merge latest PRs
+## Merge latest PRs
 - Merge latest Pull Requests into `master` that are for the latest release
 - Pull Requests and Bug Fixes go directly into `master` after basic testing
 
-### Test release
+## Test release
 
 #### Prepare test release
 - update `master` from remote
@@ -46,7 +44,7 @@ poetry publish -r testpypi --username "<USERNAME>" --password "<PASSWORD>"
 ```
 
 
-### Release
+## Release
 
 
 #### Prepare release
