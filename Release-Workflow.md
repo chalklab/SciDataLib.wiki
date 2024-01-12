@@ -1,6 +1,6 @@
 ## Merge latest PRs
-- Merge latest Pull Requests into `master` that are for the latest release
-- Pull Requests and Bug Fixes go directly into `master` after basic testing
+- Merge latest Pull Requests into `main` that are for the latest release
+- Pull Requests and Bug Fixes go directly into `main` after basic testing
 
 ## Test release
 
