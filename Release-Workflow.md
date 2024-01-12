@@ -5,8 +5,8 @@
 ## Test release
 
 #### Prepare test release
-- update `master` from remote
-  - `git pull origin master`
+- update `main` from remote
+  - `git pull origin main`
 - make sure version is updated in `pyproject.toml`
   - under the `[tool.poetry]`, update the version to the "vMAJOR.MINOR.PATCH-alpha.ITERATION"
   - Example for `v0.2.6-apha.1`:
@@ -48,8 +48,8 @@ poetry publish -r testpypi --username "<USERNAME>" --password "<PASSWORD>"
 
 
 #### Prepare release
-- update `master` from remote
-  - `git pull origin master`
+- update `main` from remote
+  - `git pull origin main`
 - make sure version is updated in `pyproject.toml`
   - under the `[tool.poetry]`, update the version to the "vMAJOR.MINOR.PATCH"
   - Example for `v0.2.6`:
