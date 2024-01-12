@@ -60,13 +60,20 @@ version = "v0.2.6"
 ...
 ```
   - if this was not done, commit this change before tagging
-- create the tag
-  - "vMAJOR.MINOR.PATCH"
+
+#### Create release via the UI (preferred)
+
+Using the [GitHub release instructions](https://docs.github.com/en/repositories/releasing-projects-on-github/automatically-generated-release-notes), you can tag and release and generate release notes automatically from the UI.
+
+
+#### Create the tag locally
+To tag locally, use the following to tag with proper format of the version tag, "vMAJOR.MINOR.PATCH":
   - e.g. `git tag v0.2.6`
 
 #### Automatically deploy release via tag to [PyPi](https://pypi.org/project/scidatalib)
-- after creating the tag previously, push latest tags
+- if tag was created locally, push latest tags; if using the UI, skip to next step
   - `git push --tags`
+
 - check GitHub Actions release
   - pushing the tag will initiate the GitHub Actions `.github/workflows/releases.yml` workflow, called "Release to PyPi"
   - ensure the "Build Python package and Upload to PyPi" setup completes successfully to upload to the package to PyPi
